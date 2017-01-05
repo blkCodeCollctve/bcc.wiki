@@ -1,5 +1,4 @@
-# BCC Code of Conduct
-
+--------------------------
 
 - Be respectful of others
 - Do not harass others
