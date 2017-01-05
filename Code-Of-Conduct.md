@@ -90,7 +90,7 @@ We feel this requirement is adequately covered by the above built-in Slack featu
 ## Changes
 This code of conduct is subject to change as circumstances require, all current members of the Black Code Collective community will be notified through the [#annoucements](https://blkcodecollctve.slack.com/messages/announcements) channel prior to these changes taking effect.
 
-If you feel there are aspects to this code of conduct which should be modified, please open a pull request with your suggested changes at [https://github.com/blkCodeCollctve/code-of-conduct](https://github.com/blkCodeCollctve/code-of-conduct).
+If you feel there are aspects to this code of conduct which should be modified, please contact one of the organizers with your suggestions.
 
 ## Credits
 
