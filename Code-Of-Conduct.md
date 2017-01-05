@@ -12,7 +12,7 @@ Acting according to our code of conduct should not leave you in an embarrassing 
 
 **This is a safe space, lets keep it that way.**
 
-## Code of Conduct
+# Code of Conduct
 
 “Black Code Collective” in this document refers to the Black Code Collective Slack organization at [https://blkcodecollctve.slack.com/](https://blkcodecollctve.slack.com/). “The administrators” refers to the administrators on this organization, a [list is available at the top of the Team Directory](https:/blkcodecollctve.slack.com/team) (must be a member of the organization to view).
 
