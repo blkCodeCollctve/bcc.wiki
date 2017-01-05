@@ -1,7 +1,7 @@
 --------------------------
-
+# The TL;DR
 - Be respectful of others
-- Do not harass others
+- Do not harass/solicit others
 - Do not share personal information of others to people outside the community
 - Do not divulge privileged information of any company, to anyone in our team
 - Job opportunities can be posted in [#jobs](https://blkcodecollctve.slack.com/messages/jobs/), but any professional recruitment should go through group organizers.
@@ -10,7 +10,7 @@
 
 Acting according to our code of conduct should not leave you in an embarrassing situation. That said, be careful never to divulge any personal or confidential information in Slack. We have no control over how anybody else in the team could be logging and using the information provided by anyone else.
 
-This is a safe space, lets keep it that way.
+**This is a safe space, lets keep it that way.**
 
 ## Code of Conduct
 
