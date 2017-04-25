@@ -1,6 +1,6 @@
-#Codewars
+# Codewars
 
-##What is Codewars?
+## What is Codewars?
 
 Codewars is a website that provides coding challenges, or coding katas, that build knowledge of coding fundamentals and problem solving skills.  Details can be found here (https://www.codewars.com/docs).
 
