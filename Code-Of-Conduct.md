@@ -14,9 +14,9 @@ Acting according to our code of conduct should not leave you in an embarrassing 
 
 # Code of Conduct
 
-“Black Code Collective” in this document refers to the Black Code Collective Slack organization at [https://blkcodecollctve.slack.com/](https://blkcodecollctve.slack.com/). “The administrators” refers to the administrators on this organization, a [list is available at the top of the Team Directory](https:/blkcodecollctve.slack.com/team) (must be a member of the organization to view).
+“Black Code Collective” in this document refers to the Black Code Collective Slack organization at [https://blkcodecollctve.slack.com/](https://blkcodecollctve.slack.com/). “The administrators” refers to the administrators on this organization, a [list is available at the top of the Team Directory (click on `view admins`)](https://blkcodecollctve.slack.com/team#admin_list) (must be a member of the organization to view).
 
-Black Code Collective isWe dedicated to providing a harassment-free experience for everyone. We do not tolerate harassment of participants in any form.
+Black Code Collective is dedicated to providing a harassment-free experience for everyone. We do not tolerate harassment of participants in any form.
 
 This code of conduct applies to all Black Code Collective spaces, including meetup.com, public channels, private channels and direct messages, both online and off. Anyone who violates this code of conduct may be sanctioned or expelled from these spaces at the discretion of the administrators.
 
@@ -43,16 +43,16 @@ Harassment includes:
 
 ## Conduct specific to recruitment activities
 
-The Black Code Collective group, and its admins, acknowledge that finding skilled black developers is a serious problem that needs serious attention. However, the Black Code Collective slack channel is first and foremost a safe space for developers to talk, share and collaborate. Therefore, the following are specific conditions regarding recruitment, and recruitment opportunities.
+The Black Code Collective group, and its admins, acknowledge that finding skilled black developers is a serious problem that needs serious attention. However, the Black Code Collective slack channel is first and foremost a **safe space for developers to talk, share and collaborate**. Therefore, the following are specific conditions regarding recruitment, and recruitment opportunities.
 
-* Professional recruiters are regrettably not allowed access to the Black Code Collective group unless approved by organizers.
+* Professional recruiters are not allowed access to the Black Code Collective group unless approved by organizers.
 * Users (including admins) may not under any circumstances share personal details of Black Code Collective members with recruiters without that user's explicit consent.
 * Advertising an opportunity in brief within the [#jobs](https://blkcodecollctve.slack.com/messages/jobs/) is acceptable unless by professional recruiters.
 
 
 ## Reporting
 
-If you are being harassed by a member of Black Code Collective, notice that someone else is being harassed, or have any other concerns, please [contact an admin](https:/blkcodecollctve.slack.com/team) directly via DM. Administrators will respond as soon as they are able. If the person who is harassing you is on the admin team, they will recuse themselves from handling your incident.
+If you are being harassed by a member of Black Code Collective, notice that someone else is being harassed, or have any other concerns, please [contact an admin](https://blkcodecollctve.slack.com/team) directly via DM. Administrators will respond as soon as they are able. If the person who is harassing you is on the admin team, they will recuse themselves from handling your incident.
 
 This code of conduct applies to Black Code Collective spaces, but if you are being harassed by a member of Black Code Collective outside of our spaces, we still want to know about it. We will take all good-faith reports of harassment by Black Code Collective members, especially the administrators, seriously. This includes harassment outside our spaces and harassment that took place at any point in time. The administrators reserve the right to exclude people from Black Code Collective based on their past behavior, including behavior outside Black Code Collective spaces and behavior towards people who are not members of the Black Code Collective community.
 
