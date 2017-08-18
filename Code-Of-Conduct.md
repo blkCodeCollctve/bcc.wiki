@@ -52,7 +52,7 @@ The Black Code Collective group, and its admins, acknowledge that finding skille
 
 ## Participation Expectations
 ### Meetup Attendance
-Members of the Black Code Collective meetup are expected to keep their RSVPs current.  Doing so ensures that Black Code Collective resources are efficiently utilized.  As such, co-organizers reserve the right to remove any member who is a no-show to more than three meetup events.  In this context, a no-show is a member who does not update his or her meetup RSVP status at least three hours prior to the start of a meetup event.
+Members of the Black Code Collective meetup are expected to keep their RSVPs current.  Doing so ensures that Black Code Collective resources are efficiently utilized.  As such, organizers reserve the right to remove any member who is a no-show to more than three meetup events.  In this context, a no-show is a member who, after RSVP-ing 'yes' to a meetup, does not attend the meetup *and* does not change his or her meetup status at least three hours prior to the start of the meetup event.
 
 ### Engagement
 TBD
