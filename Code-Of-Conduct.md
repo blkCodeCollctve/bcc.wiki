@@ -43,11 +43,12 @@ Harassment includes:
 
 ## Conduct specific to recruitment activities
 
-The Black Code Collective group, and its admins, acknowledge that finding skilled black developers is a serious problem that needs serious attention. However, the Black Code Collective slack channel is first and foremost a **safe space for developers to talk, share and collaborate**. Therefore, the following are specific conditions regarding recruitment, and recruitment opportunities.
+The Black Code Collective group, and its admins, acknowledge that finding skilled black developers is a serious problem that needs serious attention. However, the Black Code Collective Slack team is first and foremost a **safe space for developers to talk, share and collaborate**. Therefore, the following are specific conditions regarding recruitment, and recruitment opportunities.
 
 * Professional recruiters are not allowed access to the Black Code Collective group unless approved by organizers.
 * Users (including admins) may not under any circumstances share personal details of Black Code Collective members with recruiters without that user's explicit consent.
 * Advertising an opportunity in brief within the [#jobs](https://blkcodecollctve.slack.com/messages/jobs/) is acceptable unless by professional recruiters.
+* Those looking for developer assistance, including but not limited to non-technical founders, are prohibited from soliciting members but are otherwise welcome to attend Black Code Collective events and participate in Slack discussions.
 
 
 ## Participation Expectations
