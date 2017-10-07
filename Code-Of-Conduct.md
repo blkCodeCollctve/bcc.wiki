@@ -6,6 +6,7 @@
 - Do not divulge privileged information of any company, to anyone in our team
 - Job opportunities can be posted in [#jobs](https://blkcodecollctve.slack.com/messages/jobs/), but any professional recruitment should go through group organizers.
 - Don't spam the channels with links, screenshots, or other external information for the purpose of monetizing or soliciting members
+- Don't RSVP 'yes' and then not attend meetups 
 
 
 Acting according to our code of conduct should not leave you in an embarrassing situation. That said, be careful never to divulge any personal or confidential information in Slack. We have no control over how anybody else in the team could be logging and using the information provided by anyone else.
