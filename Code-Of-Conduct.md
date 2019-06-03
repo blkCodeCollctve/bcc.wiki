@@ -2,6 +2,7 @@
 # The TL;DR
 - Be respectful of others
 - Do not harass/solicit others
+- Do not engage or encourage others to engage in illegal activities
 - Do not share personal information of others to people outside the community
 - Do not divulge privileged information of any company, to anyone in our team
 - Job opportunities can be posted in [#jobs](https://blkcodecollctve.slack.com/messages/jobs/), but any professional recruitment should go through group organizers.
@@ -74,6 +75,7 @@ Classes of content which we deem to be unsuitable include:
 
  - Pornographic or sexually suggestive material, either in graphic or text form.
  - Depictions of physical or emotional abuse, either in graphic or text form.
+ - Communications describing current illegal activities or any exchange which aids others in the performance of illegal activities.
  - Persecution of any individual as a result of their race, gender, religion or other physical traits.
  - Material intended to, without basis, harm the reputation of any individual whether a member or not.
  - Unsolicited advertising with the exception of job offers in the [#jobs](https://blkcodecollctve.slack.com/messages/jobs/) channel.
